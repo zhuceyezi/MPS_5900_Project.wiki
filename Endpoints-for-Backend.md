@@ -38,6 +38,8 @@ This endpoint is used for submitting employee details along with an image for fa
 | 200         | Request was successful.               |
 | 400         | Bad request. Possible missing fields. |
 | 500         | Internal server error.                |
+
+
 **Sample Response:**  
 ```json
 {
