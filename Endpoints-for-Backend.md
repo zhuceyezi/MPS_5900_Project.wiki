@@ -1,0 +1,21 @@
+### Endpoint: `POST /facial`
+
+**Description:**  
+This endpoint is used for submitting employee details along with an image for facial recognition or verification purposes.
+
+**URL:**  
+`http://<backend url>/facial`
+
+**Method:**  
+`POST`
+
+**Body Parameters:**
+
+| Parameter      | Type   | Description                                                | Required |
+| -------------- | ------ | ---------------------------------------------------------- | -------- |
+| `employeeId`   | Text   | The unique ID of the employee.                             | Yes      |
+| `employeeName` | Text   | The name of the employee.                                  | Yes      |
+| `image`        | File   | The image file of the employee for facial recognition (e.g., `jpg`, `png`). | Yes      |
+
+**Request Body Type:**  
+- `form-data`
