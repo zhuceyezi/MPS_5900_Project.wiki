@@ -28,10 +28,10 @@ This endpoint is used for submitting employee details along with an image for fa
 | `id`          | Integer | The unique identifier of the record.                   |
 | `employeeId`  | String  | The ID of the employee submitted in the request.       |
 | `employeeName`| String  | The name of the employee submitted in the request.     |
-| `imageId`     | Integer | The ID of the stored image. May be `null` if not set.  |
-| `lastLogin`   | String  | The timestamp of the employee's last login.            |
-| `createdAt`   | String  | The timestamp when the record was created.             |
-| `updatedAt`   | String  | The timestamp when the record was last updated.        |
+| `imageId`     | String  | The ID of the stored image. May be `null` if not set.  |
+| `lastLogin`   | Date    | The timestamp of the employee's last login.            |
+| `createdAt`   | Date    | The timestamp when the record was created.             |
+| `updatedAt`   | Date    | The timestamp when the record was last updated.        |
 
 | Status Code | Description                            |
 | ----------- | -------------------------------------- |
