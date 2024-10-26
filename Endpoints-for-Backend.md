@@ -1,4 +1,4 @@
-## Register new employee with image
+# Register new employee with image
 **Endpoint: `POST /facial`**
 
 **Description:**  
@@ -23,9 +23,9 @@ This endpoint is used for submitting employee details along with an image for fa
 
 **Response:** `true` if success, `false` if error.
 
-## Validate Employee
+# Validate Employee
 
-Endpoint: `POST /facial/validate`
+**Endpoint: `POST /facial/validate`**
 
 **Description:**  
 This endpoint is used to validate an image for facial recognition purposes. The image file must be uploaded as a form-data parameter.
