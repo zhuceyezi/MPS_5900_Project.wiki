@@ -23,12 +23,50 @@ This endpoint is used for submitting employee details along with an image for fa
 
 **Response:** `true` if success, `false` if error.
 
-| Status Code | Description                            |
-| ----------- | -------------------------------------- |
-| 200         | Request was successful.               |
-| 400         | Bad request. Possible missing fields. |
-| 500         | Internal server error.                |
+## Validate Employee
 
+Endpoint: `POST /facial/validate`
 
+**Description:**  
+This endpoint is used to validate an image for facial recognition purposes. The image file must be uploaded as a form-data parameter.
 
+**URL:**  
+`http://localhost:3000/facial/validate`
+
+**Method:**  
+`POST`
+
+**Body Parameters:**
+
+| Parameter | Type | Description                                      | Required |
+| --------- | ---- | ------------------------------------------------ | -------- |
+| `image`   | File | The image file to be validated.                  | Yes      |
+
+**Request Body Type:**  
+- `form-data`
+
+**Response Fields:**
+
+| Field         | Type    | Description                                            |
+| ------------- | ------- | ------------------------------------------------------ |
+| `id`          | Integer | The unique identifier of the record.                   |
+| `employeeId`  | String  | The ID of the employee submitted in the request.       |
+| `employeeName`| String  | The name of the employee submitted in the request.     |
+| `imageId`     | String  | The ID of the stored image. May be `null` if not set.  |
+| `lastLogin`   | Date    | The timestamp of the employee's last login.            |
+| `createdAt`   | Date    | The timestamp when the record was created.             |
+| `updatedAt`   | Date    | The timestamp when the record was last updated.        |
+
+**Sample Response:**  
+```json
+{
+    "id": 1,
+    "employeeId": "1",
+    "employeeName": "hl",
+    "imageId": null,
+    "lastLogin": "2024-10-26T05:15:07.000Z",
+    "createdAt": "2024-10-26T05:15:07.000Z",
+    "updatedAt": "2024-10-26T05:15:07.000Z"
+}
+```
 
