@@ -1,5 +1,5 @@
 ## Register new employee with image
-** Endpoint: `POST /facial` **
+**Endpoint: `POST /facial`**
 
 **Description:**  
 This endpoint is used for submitting employee details along with an image for facial recognition or verification purposes.
