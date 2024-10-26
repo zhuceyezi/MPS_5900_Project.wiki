@@ -4,7 +4,7 @@
 This endpoint is used for submitting employee details along with an image for facial recognition or verification purposes.
 
 **URL:**  
-`http://<backend url>/facial`
+`http://127.0.0.1:3000/facial`
 
 **Method:**  
 `POST`
