@@ -69,4 +69,28 @@ This endpoint is used to validate an image for facial recognition purposes. The 
     "updatedAt": "2024-10-26T05:15:07.000Z"
 }
 ```
+# Add Feedback
 
+**Endpoint: `POST /employees/addFeedback`**
+
+**Description:**  
+This endpoint is used to validate an image for facial recognition purposes. The image file must be uploaded as a form-data parameter.
+
+**URL:**  
+`http://localhost:3000/employees/addFeedback`
+
+**Method:**  
+`POST`
+
+**Body Parameters:**
+
+|     Parameter    |  Type  | Description                                      | Required |
+| ---------------  | ------ | ------------------------------------------------ | -------- |
+| `employeeID`     | String | The employeeID of that employee.                 |   Yes    |
+| `employeeName`   | String | The name of that employee.                       |   Yes    |
+| `content`        | String | The actual content of the feedback.              |   Yes    |
+
+**Request Body Type:**  
+- `form-data`
+
+**Response:** `true` if success, `false` if error. See response code for detailed state.
