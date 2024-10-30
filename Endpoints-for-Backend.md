@@ -74,7 +74,7 @@ This endpoint is used to validate an image for facial recognition purposes. The 
 **Endpoint: `POST /employees/addFeedback`**
 
 **Description:**  
-This endpoint is used to validate an image for facial recognition purposes. The image file must be uploaded as a form-data parameter.
+Add a new feedback from the user to the database.
 
 **URL:**  
 `http://localhost:3000/employees/addFeedback`
