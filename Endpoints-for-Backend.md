@@ -86,7 +86,7 @@ Add a new feedback from the user to the database.
 
 |     Parameter    |  Type  | Description                                      | Required |
 | ---------------  | ------ | ------------------------------------------------ | -------- |
-| `employeeID`     | String | The employeeID of that employee.                 |   Yes    |
+| `employeeId`     | String | The employeeID of that employee.                 |   Yes    |
 | `employeeName`   | String | The name of that employee.                       |   Yes    |
 | `content`        | String | The actual content of the feedback.              |   Yes    |
 
