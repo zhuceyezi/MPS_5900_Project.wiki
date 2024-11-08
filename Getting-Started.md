@@ -45,7 +45,7 @@ In the Users board, click "Create User".
 
 Amazon suggests that it's best practice to setup a group and attach permissions to a group instead. In out application, we only use the user as a medium to send images to amazon, and it's very likely that we only have that one user. We can directly attach policies to that user.
 
-![image-20241108125903934](C:\Users\hln12\AppData\Roaming\Typora\typora-user-images\image-20241108125903934.png)
+![image](https://github.com/user-attachments/assets/b2d1976c-6a99-44e6-a1ee-5318312587eb)
 
 1. Select Attach policies directly
 2. On "Permissions policies" search bar, type "Rekognition"
