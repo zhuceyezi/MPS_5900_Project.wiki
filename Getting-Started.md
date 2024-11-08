@@ -73,7 +73,7 @@ Click "Security credentials".
 
 Scroll down, you will find "Access Keys".
 
-![image-20241108131001847](C:\Users\hln12\AppData\Roaming\Typora\typora-user-images\image-20241108131001847.png)
+![image](https://github.com/user-attachments/assets/90d4fcb2-2104-474a-99f0-fb354033d9f8)
 
 The user and the credentials we create are very likely stored in back-end server and are not frequently accessed by other people. We will create a long-term access key here. Simply click "Create access key".
 
