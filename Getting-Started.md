@@ -90,5 +90,3 @@ You will see your Access key below. Copy "Access key" and "Secret access key".
 **Backup your Secret access key as soon as possible, because you will not be able to see them again.**
 
 ![image](https://github.com/user-attachments/assets/9951edbe-a30c-47bb-86f7-c735b6704bc7)
-
-![image-20241108132132562](C:\Users\hln12\AppData\Roaming\Typora\typora-user-images\image-20241108132132562.png)
