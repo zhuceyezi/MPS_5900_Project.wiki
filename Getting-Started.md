@@ -317,5 +317,5 @@ You are ready to go.
 >
 > By default, our application runs on port 3000. To change it, simply add:
 >
-> PORT=<The port number you want> into your .env.
+> PORT=\<The port number you want\> into your .env.
 
