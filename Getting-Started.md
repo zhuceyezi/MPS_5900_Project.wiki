@@ -138,12 +138,14 @@ Give your collection a name. The collection id is simply a string of its name.
 
 For example:
 
+> ```
 > $ aws rekognition create-collection --collection-id faces
 > {
 >     "StatusCode": 200,
 >     "CollectionArn": "aws:rekognition:us-east-1:084828595447:collection/faces",
 >     "FaceModelVersion": "7.0"
 > }
+> ```
 
 Once you see status code 200 with no error, you are successful.
 
@@ -155,6 +157,7 @@ aws rekognition list-collections
 
 Sample output:
 
+> ```
 > $ aws rekognition list-collections
 > {
 >     "CollectionIds": [
@@ -164,6 +167,7 @@ Sample output:
 >         "7.0"
 >     ]
 > }
+> ```
 
 > [!IMPORTANT]
 >
